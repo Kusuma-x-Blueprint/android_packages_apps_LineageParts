@@ -42,4 +42,5 @@
 -keepclassmembers class * {
     public static ** SEARCH_INDEX_DATA_PROVIDER;
     public static ** SUMMARY_PROVIDER;
+    public static ** SWITCH_PROVIDER;
 }
