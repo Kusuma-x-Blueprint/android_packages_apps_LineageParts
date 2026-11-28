@@ -6,6 +6,7 @@
 
 package org.lineageos.lineageparts.hardware;
 
+import android.content.Context;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.UserHandle;
@@ -131,5 +132,24 @@ public class DisplayRotation extends SettingsPreferenceFragment {
             return context.getString(R.string.display_rotation_disabled);
         }
         return context.getString(R.string.display_rotation_enabled);
+    };
+
+    public static final SwitchProvider SWITCH_PROVIDER = new SwitchProvider() {
+        @Override
+        public boolean isChecked(Context context, String key) {
+            return !RotationPolicy.isRotationLocked(context);
+        }
+
+        @Override
+        public boolean setChecked(Context context, String key, boolean checked) {
+            RotationPolicy.setRotationLockForAccessibility(
+                    context, !checked, /* caller= */ "DisplayRotation");
+            return true;
+        }
+
+        @Override
+        public Uri getWatchUri(Context context, String key) {
+            return Settings.System.getUriFor(Settings.System.ACCELEROMETER_ROTATION);
+        }
     };
 }
