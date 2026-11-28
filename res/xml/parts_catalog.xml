@@ -100,4 +100,9 @@
           android:title="@string/torch_long_press_power_gesture_title"
           android:fragment="org.lineageos.lineageparts.gestures.TorchLongPressPowerSettings"
           lineage:xmlRes="@xml/torch_long_press_power_gesture_settings" />
+
+    <part android:key="quick_pulldown"
+          android:title="@string/status_bar_quick_qs_pulldown_title"
+          android:fragment="org.lineageos.lineageparts.gestures.QuickPulldownSettings"
+          lineage:xmlRes="@xml/quick_pulldown_gesture_settings" />
 </parts-catalog>

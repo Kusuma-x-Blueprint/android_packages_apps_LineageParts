@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:lineage="http://schemas.android.com/apk/res-auto"
+    android:key="quick_pulldown"
+    android:title="@string/status_bar_quick_qs_pulldown_title">
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="qs_quick_pulldown_switch"
+        android:title="@string/status_bar_quick_qs_pulldown_switch_title"
+        android:persistent="false" />
+
+    <PreferenceCategory
+        android:key="qs_quick_pulldown_side_category"
+        android:title="@string/status_bar_quick_qs_pulldown_side_title" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="qs_quick_pulldown_footer"
+        android:title="@string/status_bar_quick_qs_pulldown_footer"
+        lineage:searchable="false" />
+</PreferenceScreen>
