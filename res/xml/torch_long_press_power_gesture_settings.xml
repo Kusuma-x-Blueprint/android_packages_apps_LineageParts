@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:lineage="http://schemas.android.com/apk/res-auto"
+    android:key="torch_long_press_power"
+    android:title="@string/torch_long_press_power_gesture_title">
+
+    <lineageos.preference.LineageSystemSettingMainSwitchPreference
+        android:key="torch_long_press_power_gesture"
+        android:title="@string/torch_long_press_power_gesture_title"
+        android:defaultValue="false" />
+
+    <PreferenceCategory
+        android:key="torch_long_press_power_timeout_category"
+        android:title="@string/torch_long_press_power_timeout_title" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="torch_long_press_power_footer"
+        android:title="@string/torch_long_press_power_gesture_desc"
+        lineage:searchable="false" />
+</PreferenceScreen>

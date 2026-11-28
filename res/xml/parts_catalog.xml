@@ -95,4 +95,9 @@
           android:title="@string/live_display_color_profile_title"
           android:fragment="org.lineageos.lineageparts.livedisplay.ColorProfileFragment"
           lineage:xmlRes="@xml/color_profile_settings" />
+
+    <part android:key="torch_long_press_power"
+          android:title="@string/torch_long_press_power_gesture_title"
+          android:fragment="org.lineageos.lineageparts.gestures.TorchLongPressPowerSettings"
+          lineage:xmlRes="@xml/torch_long_press_power_gesture_settings" />
 </parts-catalog>
