@@ -5,7 +5,6 @@
 -->
 <PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:lineage="http://schemas.android.com/apk/res-auto"
     android:key="quick_pulldown"
     android:title="@string/status_bar_quick_qs_pulldown_title">
 
@@ -20,6 +19,5 @@
 
     <com.android.settingslib.widget.FooterPreference
         android:key="qs_quick_pulldown_footer"
-        android:title="@string/status_bar_quick_qs_pulldown_footer"
-        lineage:searchable="false" />
+        android:title="@string/status_bar_quick_qs_pulldown_footer" />
 </PreferenceScreen>

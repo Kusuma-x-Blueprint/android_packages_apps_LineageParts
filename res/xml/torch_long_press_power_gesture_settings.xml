@@ -5,7 +5,6 @@
 -->
 <PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:lineage="http://schemas.android.com/apk/res-auto"
     android:key="torch_long_press_power"
     android:title="@string/torch_long_press_power_gesture_title">
 
@@ -20,6 +19,5 @@
 
     <com.android.settingslib.widget.FooterPreference
         android:key="torch_long_press_power_footer"
-        android:title="@string/torch_long_press_power_gesture_desc"
-        lineage:searchable="false" />
+        android:title="@string/torch_long_press_power_gesture_desc" />
 </PreferenceScreen>
