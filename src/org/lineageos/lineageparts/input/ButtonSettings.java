@@ -7,7 +7,9 @@
 package org.lineageos.lineageparts.input;
 
 import android.content.Context;
+import android.content.Intent;
 import android.content.SharedPreferences;
+import android.content.pm.PackageManager;
 import android.content.res.Resources;
 import android.os.Bundle;
 import android.os.UserHandle;
@@ -28,7 +30,6 @@ import org.lineageos.lineageparts.search.BaseSearchIndexProvider;
 import org.lineageos.lineageparts.search.Searchable;
 import org.lineageos.lineageparts.utils.DeviceUtils;
 import org.lineageos.lineageparts.utils.GenericUtils;
-import lineageos.preference.ConstraintsHelper;
 
 import java.util.Set;
 
@@ -99,7 +100,9 @@ public class ButtonSettings extends SettingsPreferenceFragment implements Search
     }
 
     public static boolean hasAdditionalButtons(Context context) {
-        return ConstraintsHelper.resolveIntent(context, ACTION_ADDITIONAL_BUTTONS_SETTINGS);
+        final Intent intent = new Intent(ACTION_ADDITIONAL_BUTTONS_SETTINGS);
+        return context.getPackageManager().resolveActivityAsUser(
+                intent, PackageManager.MATCH_SYSTEM_ONLY, UserHandle.myUserId()) != null;
     }
 
     public static boolean isSupported(Context context) {
