@@ -18,6 +18,7 @@
 -keep class org.lineageos.lineageparts.privacyguard.*
 -keep class org.lineageos.lineageparts.profiles.*
 -keep class org.lineageos.lineageparts.sounds.*
+-keep class org.lineageos.lineageparts.statusbar.*
 
 # Keep keyhandler constructor
 -keep public class * implements com.android.internal.os.DeviceKeyHandler {

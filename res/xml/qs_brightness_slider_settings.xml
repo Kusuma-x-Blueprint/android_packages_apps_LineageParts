@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:lineage="http://schemas.android.com/apk/res-auto"
+    android:key="qs_brightness_slider"
+    android:title="@string/qs_brightness_slider_title">
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="qs_brightness_slider_switch"
+        android:title="@string/status_bar_brightness_slider_switch_title"
+        android:persistent="false" />
+
+    <PreferenceCategory
+        android:key="qs_brightness_slider_show_category"
+        android:title="@string/status_bar_brightness_slider_show_title" />
+
+    <PreferenceCategory
+        android:key="qs_brightness_slider_position_category"
+        android:title="@string/status_bar_brightness_slider_position_title" />
+
+    <PreferenceCategory
+        android:key="qs_show_auto_brightness_category">
+
+        <lineageos.preference.LineageSecureSettingSwitchPreference
+            android:key="qs_show_auto_brightness"
+            android:title="@string/status_bar_brightness_slider_auto_title"
+            android:summary="@string/status_bar_brightness_slider_auto_summary"
+            android:dependency="qs_brightness_slider_switch"
+            lineage:requiresConfig="@*android:bool/config_automatic_brightness_available"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="qs_brightness_slider_footer"
+        android:title="@string/status_bar_brightness_slider_summary" />
+</PreferenceScreen>

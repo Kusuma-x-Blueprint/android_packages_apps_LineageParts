@@ -115,4 +115,9 @@
           android:title="@string/click_partial_screenshot_title"
           android:fragment="org.lineageos.lineageparts.gestures.ClickPartialScreenshotSettings"
           lineage:xmlRes="@xml/click_partial_screenshot_gesture_settings" />
+
+    <part android:key="qs_brightness_slider"
+          android:title="@string/qs_brightness_slider_title"
+          android:fragment="org.lineageos.lineageparts.statusbar.QsBrightnessSliderSettings"
+          lineage:xmlRes="@xml/qs_brightness_slider_settings" />
 </parts-catalog>

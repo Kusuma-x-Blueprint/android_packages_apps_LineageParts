@@ -487,7 +487,11 @@
 
     <!-- Status bar - Brightness -->
     <string name="status_bar_brightness_category">Brightness</string>
+    <string name="qs_brightness_slider_title">Quick Settings brightness slider</string>
     <string name="status_bar_brightness_slider_title">Brightness slider</string>
+    <string name="status_bar_brightness_slider_switch_title">Show brightness slider</string>
+    <string name="status_bar_brightness_slider_show_title">When to show</string>
+    <string name="status_bar_brightness_slider_off">Off</string>
     <string name="status_bar_brightness_slider_summary">Adjust brightness from the Quick Settings</string>
     <string name="status_bar_brightness_slider_auto_title">Auto brightness</string>
     <string name="status_bar_brightness_slider_auto_summary">Show toggle for adaptive brightness near the slider</string>
