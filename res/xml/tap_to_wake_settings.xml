@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="tap_to_wake"
+    android:title="@string/tap_to_wake_title">
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="tap_to_wake_switch"
+        android:title="@string/tap_to_wake_switch_title"
+        android:persistent="false" />
+
+    <PreferenceCategory
+        android:key="tap_to_wake_mode_category"
+        android:title="@string/tap_to_wake_mode_title" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="tap_to_wake_footer"
+        android:title="@string/tap_to_wake_footer" />
+</PreferenceScreen>

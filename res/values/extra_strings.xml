@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Pelita
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Tap to wake -->
+    <string name="tap_to_wake_title">Tap to wake</string>
+    <string name="tap_to_wake_switch_title">Use tap to wake</string>
+    <string name="tap_to_wake_mode_title">Action</string>
+    <string name="tap_to_wake_mode_wake">Wake</string>
+    <string name="tap_to_wake_mode_wake_summary">Double-tap anywhere on the screen to wake device</string>
+    <string name="tap_to_wake_mode_check_phone">Check phone</string>
+    <string name="tap_to_wake_mode_check_phone_summary">Double-tap to show ambient display instead of waking</string>
+    <string name="tap_to_wake_footer">Double-tap anywhere on the screen when it is off to wake the device or check notifications on Ambient Display.</string>
+    <string name="tap_to_wake_summary_on">%1$s</string>
+    <string name="tap_to_wake_summary_off">Off</string>
+</resources>

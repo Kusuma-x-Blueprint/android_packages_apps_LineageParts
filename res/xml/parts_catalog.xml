@@ -120,4 +120,9 @@
           android:title="@string/qs_brightness_slider_title"
           android:fragment="org.lineageos.lineageparts.statusbar.QsBrightnessSliderSettings"
           lineage:xmlRes="@xml/qs_brightness_slider_settings" />
+
+    <part android:key="tap_to_wake_settings"
+          android:title="@string/tap_to_wake_title"
+          android:fragment="org.lineageos.lineageparts.gestures.TapToWakeSettings"
+          lineage:xmlRes="@xml/tap_to_wake_settings" />
 </parts-catalog>
