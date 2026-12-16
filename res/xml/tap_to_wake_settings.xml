@@ -5,7 +5,7 @@
 -->
 <PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android"
-    android:key="tap_to_wake"
+    android:key="tap_to_wake_settings"
     android:title="@string/tap_to_wake_title">
 
     <com.android.settingslib.widget.MainSwitchPreference
