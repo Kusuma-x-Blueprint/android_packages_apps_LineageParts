@@ -5,8 +5,13 @@
 -->
 <PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:key="volume_button_music_controls"
     android:title="@string/volbtn_music_controls_title">
+
+    <com.android.settingslib.widget.IllustrationPreference
+        android:key="volume_button_music_controls_illustration"
+        app:lottie_rawRes="@raw/lottie_volume_button_music_controls" />
 
     <lineageos.preference.LineageSystemSettingSwitchPreference
         android:key="volbtn_music_controls"

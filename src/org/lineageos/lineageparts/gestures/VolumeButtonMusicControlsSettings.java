@@ -23,6 +23,7 @@ public class VolumeButtonMusicControlsSettings extends SettingsPreferenceFragmen
         implements Searchable {
 
     private static final String KEY_PART = "volume_button_music_controls";
+    private static final String KEY_ILLUSTRATION = "volume_button_music_controls_illustration";
     private static final String KEY_MUSIC_CONTROLS = LineageSettings.System.VOLBTN_MUSIC_CONTROLS;
 
     @Override
@@ -45,6 +46,7 @@ public class VolumeButtonMusicControlsSettings extends SettingsPreferenceFragmen
         @Override
         public Set<String> getNonIndexableKeys(Context context) {
             final Set<String> result = new ArraySet<>();
+            result.add(KEY_ILLUSTRATION);
             if (!DeviceUtils.hasVolumeKeys(context)) {
                 result.add(KEY_PART);
                 result.add(KEY_MUSIC_CONTROLS);
