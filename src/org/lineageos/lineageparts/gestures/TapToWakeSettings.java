@@ -31,6 +31,7 @@ import java.util.Set;
 public class TapToWakeSettings extends SettingsPreferenceFragment
         implements SelectorWithWidgetPreference.OnClickListener, Searchable {
 
+    private static final String KEY_ILLUSTRATION = "tap_to_wake_illustration";
     private static final String KEY_SWITCH = "tap_to_wake_switch";
     private static final String KEY_MODE_CATEGORY = "tap_to_wake_mode_category";
     private static final String KEY_FOOTER = "tap_to_wake_footer";
@@ -193,6 +194,7 @@ public class TapToWakeSettings extends SettingsPreferenceFragment
         @Override
         public Set<String> getNonIndexableKeys(Context context) {
             final Set<String> result = new ArraySet<>();
+            result.add(KEY_ILLUSTRATION);
             result.add(KEY_FOOTER);
             if (!context.getResources().getBoolean(
                     com.android.internal.R.bool.config_supportDoubleTapWake)) {
