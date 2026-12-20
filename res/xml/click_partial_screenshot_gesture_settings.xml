@@ -5,8 +5,13 @@
 -->
 <PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:key="click_partial_screenshot_settings"
     android:title="@string/click_partial_screenshot_title">
+
+    <com.android.settingslib.widget.IllustrationPreference
+        android:key="click_partial_screenshot_illustration"
+        app:lottie_rawRes="@raw/lottie_click_partial_screenshot" />
 
     <lineageos.preference.LineageSystemSettingSwitchPreference
         android:key="click_partial_screenshot"

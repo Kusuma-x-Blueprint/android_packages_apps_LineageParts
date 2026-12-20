@@ -23,6 +23,7 @@ public class ClickPartialScreenshotSettings extends SettingsPreferenceFragment
         implements Searchable {
 
     private static final String KEY_PART = "click_partial_screenshot_settings";
+    private static final String KEY_ILLUSTRATION = "click_partial_screenshot_illustration";
     private static final String KEY_PARTIAL_SCREENSHOT =
             LineageSettings.System.CLICK_PARTIAL_SCREENSHOT;
 
@@ -46,6 +47,7 @@ public class ClickPartialScreenshotSettings extends SettingsPreferenceFragment
         @Override
         public Set<String> getNonIndexableKeys(Context context) {
             final Set<String> result = new ArraySet<>();
+            result.add(KEY_ILLUSTRATION);
             if (!DeviceUtils.hasVolumeKeys(context)) {
                 result.add(KEY_PART);
                 result.add(KEY_PARTIAL_SCREENSHOT);
