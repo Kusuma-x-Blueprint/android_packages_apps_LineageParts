@@ -8,6 +8,9 @@
     android:key="quick_pulldown"
     android:title="@string/status_bar_quick_qs_pulldown_title">
 
+    <com.android.settingslib.widget.IllustrationPreference
+        android:key="qs_quick_pulldown_illustration" />
+
     <com.android.settingslib.widget.MainSwitchPreference
         android:key="qs_quick_pulldown_switch"
         android:title="@string/status_bar_quick_qs_pulldown_switch_title"

@@ -15,6 +15,7 @@ import android.util.ArraySet;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
 
+import com.android.settingslib.widget.IllustrationPreference;
 import com.android.settingslib.widget.MainSwitchPreference;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
 
@@ -36,6 +37,7 @@ public class QuickPulldownSettings extends SettingsPreferenceFragment
     private static final String SHARED_PREF_NAME = "qs_quick_pulldown_prefs";
     private static final String PREF_LAST_PULLDOWN_SIDE = "qs_quick_pulldown_last_side";
 
+    private static final String KEY_ILLUSTRATION = "qs_quick_pulldown_illustration";
     private static final String KEY_SWITCH = "qs_quick_pulldown_switch";
     private static final String KEY_SIDE_CATEGORY = "qs_quick_pulldown_side_category";
     private static final String KEY_FOOTER = "qs_quick_pulldown_footer";
@@ -47,6 +49,7 @@ public class QuickPulldownSettings extends SettingsPreferenceFragment
 
     private final Map<Integer, SelectorWithWidgetPreference> mPreferences = new LinkedHashMap<>();
 
+    private IllustrationPreference mIllustration;
     private MainSwitchPreference mSwitch;
     private PreferenceCategory mSideCategory;
 
@@ -57,6 +60,7 @@ public class QuickPulldownSettings extends SettingsPreferenceFragment
         addPreferencesFromResource(R.xml.quick_pulldown_gesture_settings);
 
         final PreferenceScreen screen = getPreferenceScreen();
+        mIllustration = screen.findPreference(KEY_ILLUSTRATION);
         mSwitch = screen.findPreference(KEY_SWITCH);
         if (mSwitch != null) {
             mSwitch.setOnPreferenceChangeListener((preference, newValue) ->
@@ -130,6 +134,14 @@ public class QuickPulldownSettings extends SettingsPreferenceFragment
             selectedValue = mode;
         } else {
             selectedValue = getLastSide(context);
+        }
+
+        if (mIllustration != null) {
+            final boolean isRtl = ResourceUtils.isRtlMode(context.getResources());
+            final boolean isLeftEdge = (selectedValue == PULLDOWN_DIR_LEFT) ^ isRtl;
+            mIllustration.setLottieAnimationResId(isLeftEdge
+                    ? R.raw.lottie_shade_panels_separate_rtl
+                    : R.raw.lottie_shade_panels_separate_ltr);
         }
 
         if (mSwitch != null && mSwitch.isChecked() != isEnabled) {
@@ -226,6 +238,7 @@ public class QuickPulldownSettings extends SettingsPreferenceFragment
         @Override
         public Set<String> getNonIndexableKeys(Context context) {
             final Set<String> result = new ArraySet<>();
+            result.add(KEY_ILLUSTRATION);
             result.add(KEY_FOOTER);
             return result;
         }
