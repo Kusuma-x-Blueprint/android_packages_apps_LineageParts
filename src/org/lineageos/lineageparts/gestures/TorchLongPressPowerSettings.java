@@ -32,6 +32,7 @@ public class TorchLongPressPowerSettings extends SettingsPreferenceFragment
         implements SelectorWithWidgetPreference.OnClickListener, Searchable {
 
     private static final String KEY_PART = "torch_long_press_power";
+    private static final String KEY_ILLUSTRATION = "torch_long_press_power_illustration";
     private static final String KEY_SWITCH = "torch_long_press_power_gesture";
     private static final String KEY_TIMEOUT_CATEGORY = "torch_long_press_power_timeout_category";
     private static final String KEY_FOOTER = "torch_long_press_power_footer";
@@ -164,6 +165,7 @@ public class TorchLongPressPowerSettings extends SettingsPreferenceFragment
         @Override
         public Set<String> getNonIndexableKeys(Context context) {
             final Set<String> result = new ArraySet<>();
+            result.add(KEY_ILLUSTRATION);
             result.add(KEY_FOOTER);
             if (!isTorchLongPressPowerGestureAvailable(context)) {
                 result.add(KEY_PART);
