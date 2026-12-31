@@ -75,6 +75,11 @@
           android:fragment="org.lineageos.lineageparts.applications.LongScreenSettings"
           lineage:xmlRes="@xml/long_screen_prefs" />
 
+    <part android:key="protected_apps"
+          android:title="@string/protected_apps_manager_title"
+          android:fragment="org.lineageos.lineageparts.applications.ProtectedAppsSettings"
+          lineage:xmlRes="@xml/protected_apps_settings" />
+
     <part android:key="charging_sounds_settings"
           android:title="@string/charging_sounds_settings_title"
           android:fragment="org.lineageos.lineageparts.sounds.ChargingSoundsSettings"

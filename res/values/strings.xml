@@ -531,6 +531,12 @@
     <!-- Protected apps -->
     <string name="protected_apps_manager_title">Protected apps</string>
     <string name="protected_apps_manager_summary">Manage which apps are hidden behind a secure lock</string>
+    <string name="protected_apps_auth_manager">Unlock to manage protected apps</string>
+    <string name="protected_apps_no_lock_error">Please set up a secure lock screen to restrict app access</string>
+    <plurals name="protected_apps_summary">
+        <item quantity="one">%d protected app</item>
+        <item quantity="other">%d protected apps</item>
+    </plurals>
 
     <!-- Contributors cloud activity -->
     <string name="contributors_cloud_fragment_title">Contributors</string>
